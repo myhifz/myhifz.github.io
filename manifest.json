@@ -1,7 +1,7 @@
 {
   "name": "Ta’ahud · Révision du Coran",
   "short_name": "Ta’ahud",
-  "description": "Ton programme de révision du Coran, juz’ par juz’.",
+  "description": "Chaque jour, l’app te dit quoi réciter pour garder le Coran que tu as mémorisé.",
   "lang": "fr",
   "dir": "ltr",
   "start_url": "/",

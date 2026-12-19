@@ -14,7 +14,9 @@
       (function () {
         var path = location.pathname.replace(/\/+$/, '');
         // Un écran de l'application (ex. /revision) : on le garde, l'app sait l'ouvrir.
-        var screen = /^\/(bienvenue|lecteur|avance|auth|reglages|mushaf|revision|planning|moi)?(\/.*)?$/.test(path);
+        var screen = /^\/(bienvenue|lecteur|avance|bilan|planning|moi|reglages\/[a-z]+)$/.test(path);
+        // Première visite : l'app n'est pas encore installée, on ouvre l'accueil (sinon cette page se rechargerait sans fin)
+        if (!(navigator.serviceWorker && navigator.serviceWorker.controller)) screen = false;
         location.replace((screen ? path : '') + '/' + location.search + location.hash);
       })();
     </script>
@@ -33,7 +35,7 @@
   <body>
     <div>
       <h1>Ta’ahud</h1>
-      <p>Ouverture de votre application…</p>
+      <p>Ouverture de l’app…</p>
       <a href="/">Ouvrir Ta’ahud</a>
     </div>
   </body>
