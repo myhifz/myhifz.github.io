@@ -54,6 +54,15 @@
     -webkit-user-select: auto;
     user-select: auto;
   }
+  #taahud-oops[hidden] { display: none; }
+  #taahud-oops {
+    position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #F1F0ED; color: #171612;
+  }
+  #taahud-oops h1 { font-size: 24px; margin: 0 0 8px; }
+  #taahud-oops p { font-size: 16px; margin: 0 0 28px; opacity: 0.7; }
+  #taahud-oops button { height: 58px; padding: 0 44px; border: 0; border-radius: 18px; background: #F26A1F; color: #171612; font: inherit; font-size: 18px; font-weight: 800; }
+  @media (prefers-color-scheme: dark) { #taahud-oops { background: #11100E; color: #F1EADC; } }
   /* Écran d'accueil : la barre du bas ne passe pas sous la barre d'accueil de l'iPhone */
   @media (display-mode: standalone) {
     #root { padding-bottom: env(safe-area-inset-bottom); }
@@ -66,7 +75,24 @@
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/_expo/static/js/web/__common-5c7ca9bad5b8bff96005209f1ec14fd3.js" defer></script><script src="/_expo/static/js/web/entry-c4a41601ac76bd4b682c6d72b721df71.js" defer></script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/_expo/static/js/web/__common-297ac6efa6f74dfe70ccd11864b2e728.js" defer></script><script src="/_expo/static/js/web/entry-412b9cb256d2c4916b5d5db43c0c32d7.js" defer></script>
+<div id="taahud-oops" hidden>
+  <div>
+    <h1>L’app ne s’est pas ouverte</h1>
+    <p>Ta progression est gardée.</p>
+    <button type="button" onclick="location.reload()">Réessayer</button>
+  </div>
+</div>
+<script id="taahud-watch">
+  (function () {
+    var root = document.getElementById('root'), box = document.getElementById('taahud-oops');
+    function check() { box.hidden = root.childElementCount > 0; }
+    // (au-delà de 6 secondes après le chargement, quelque chose manque ; la page vide revient aussi si l'app s'arrête)
+    window.addEventListener('load', function () {
+      setTimeout(function () { check(); new MutationObserver(check).observe(root, { childList: true }); }, 6000);
+    });
+  })();
+</script>
 <script id="taahud-sw">
   (function () {
     if (!('serviceWorker' in navigator)) return;

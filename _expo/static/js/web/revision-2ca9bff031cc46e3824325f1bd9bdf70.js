@@ -1,0 +1,1 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return o}});var t=r(d[0]),n=r(d[1]),u=r(d[2]),c=r(d[3]);function o(){const o=(0,t.c)(2),f=(0,u.useToday)();let s;return o[0]!==f?(s=(0,c.jsx)(n.DayView,{t:f}),o[0]=f,o[1]=s):s=o[1],s}},768,[783,814,786,6]);
