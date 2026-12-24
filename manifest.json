@@ -9,8 +9,8 @@
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
   "orientation": "portrait",
-  "background_color": "#F1F0ED",
-  "theme_color": "#F1F0ED",
+  "background_color": "#F0E8E6",
+  "theme_color": "#F0E8E6",
   "categories": ["education", "books"],
   "icons": [
     { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },

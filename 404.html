@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Ta’ahud</title>
-    <meta name="theme-color" content="#F1F0ED" />
+    <meta name="theme-color" content="#f0e8e6" />
     <link rel="icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.json" />
@@ -14,14 +14,14 @@
       (function () {
         var path = location.pathname.replace(/\/+$/, '');
         // Un écran de l'application (ex. /revision) : on le garde, l'app sait l'ouvrir.
-        var screen = /^\/(bienvenue|lecteur|avance|bilan|revision|planning|moi|coran|progression|sens|reglages\/(confidentialite|details|pause|programme|sourates))$/.test(path);
+        var screen = /^\/(bienvenue|lecteur|avance|bilan|revision|planning|moi|mushaf|progression|sens|reglages\/(confidentialite|details|pause|programme|sourates))$/.test(path);
         // Première visite : l'app n'est pas encore installée, on ouvre l'accueil (sinon cette page se rechargerait sans fin)
         if (!(navigator.serviceWorker && navigator.serviceWorker.controller)) screen = false;
         location.replace((screen ? path : '') + '/' + location.search + location.hash);
       })();
     </script>
     <style>
-      html, body { height: 100%; margin: 0; background: #f1f0ed; color: #171612; }
+      html, body { height: 100%; margin: 0; background: #f0e8e6; color: #231a1c; }
       body {
         display: flex; align-items: center; justify-content: center;
         font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -29,7 +29,7 @@
       div { text-align: center; padding: 24px; }
       h1 { font-size: 20px; margin: 0 0 8px; }
       p { font-size: 15px; color: #69655d; margin: 0; }
-      a { display: inline-block; margin-top: 18px; color: #171612; font-weight: 700; font-size: 15px; }
+      a { display: inline-block; margin-top: 18px; color: #231a1c; font-weight: 700; font-size: 15px; }
     </style>
   </head>
   <body>

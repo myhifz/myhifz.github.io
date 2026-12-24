@@ -25,8 +25,8 @@
     </style>
   <link rel="icon" href="/favicon.ico"/><meta name="description" content="Ta’ahud · Chaque jour, l’app te dit quoi réciter pour garder le Coran que tu as mémorisé." />
 <link rel="manifest" href="/manifest.json" />
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F1F0ED" />
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#11100E" />
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F0E8E6" />
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0E0A0B" />
 <meta name="mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -35,13 +35,13 @@
 <meta name="format-detection" content="telephone=no" />
 <style id="taahud-pwa">
   html, body {
-    background-color: #F1F0ED;
+    background-color: #F0E8E6;
     color-scheme: light dark;
     overscroll-behavior: none;
     -webkit-tap-highlight-color: transparent;
   }
   @media (prefers-color-scheme: dark) {
-    html, body { background-color: #11100E; }
+    html, body { background-color: #0E0A0B; }
   }
   /* Comportement d'application : pas de sélection de texte ni de loupe au toucher long
      (l'app utilise le toucher long pour cocher une page) */
@@ -57,12 +57,12 @@
   #taahud-oops[hidden] { display: none; }
   #taahud-oops {
     position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px;
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #F1F0ED; color: #171612;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #F0E8E6; color: #22161A;
   }
   #taahud-oops h1 { font-size: 24px; margin: 0 0 8px; }
   #taahud-oops p { font-size: 16px; margin: 0 0 28px; opacity: 0.7; }
-  #taahud-oops button { height: 58px; padding: 0 44px; border: 0; border-radius: 18px; background: #F26A1F; color: #171612; font: inherit; font-size: 18px; font-weight: 800; }
-  @media (prefers-color-scheme: dark) { #taahud-oops { background: #11100E; color: #F1EADC; } }
+  #taahud-oops button { height: 58px; padding: 0 44px; border: 0; border-radius: 18px; background: #9A3347; color: #FFFFFF; font: inherit; font-size: 18px; font-weight: 800; }
+  @media (prefers-color-scheme: dark) { #taahud-oops { background: #0E0A0B; color: #F1EADC; } }
   /* Écran d'accueil : la barre du bas ne passe pas sous la barre d'accueil de l'iPhone */
   @media (display-mode: standalone) {
     #root { padding-bottom: env(safe-area-inset-bottom); }
@@ -75,7 +75,7 @@
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/_expo/static/js/web/__common-7f7c06f9adf35887964c17006df32854.js" defer></script><script src="/_expo/static/js/web/entry-04bac86719a607e4799c9b2ff4cd4d3f.js" defer></script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/_expo/static/js/web/__common-85bd45d8d225a19d1e3ed2ad9c6ee0be.js" defer></script><script src="/_expo/static/js/web/entry-b1360a66aaeaabcd4fb08763749a86db.js" defer></script>
 <div id="taahud-oops" hidden>
   <div>
     <h1>L’app ne s’est pas ouverte</h1>
